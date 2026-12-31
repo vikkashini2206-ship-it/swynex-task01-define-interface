@@ -1,0 +1,248 @@
+{
+  "dataset_type": "synthetic_mock_input",
+  "total_records": 24,
+  "schema_errors": 0,
+  "threshold_breaches": 13,
+  "records": [
+    {
+      "sample_id": "SAMPLE-0001",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 42,
+      "threshold": 60,
+      "exceeds_threshold": false,
+      "status": "open",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0002",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 14,
+      "threshold": 57,
+      "exceeds_threshold": false,
+      "status": "open",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0003",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 71,
+      "threshold": 56,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0004",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 87,
+      "threshold": 48,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0005",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 17,
+      "threshold": 48,
+      "exceeds_threshold": false,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0006",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 25,
+      "threshold": 57,
+      "exceeds_threshold": false,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0007",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 82,
+      "threshold": 59,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0008",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 59,
+      "threshold": 42,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0009",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 73,
+      "threshold": 50,
+      "exceeds_threshold": true,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0010",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 22,
+      "threshold": 40,
+      "exceeds_threshold": false,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0011",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 36,
+      "threshold": 51,
+      "exceeds_threshold": false,
+      "status": "open",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0012",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 74,
+      "threshold": 57,
+      "exceeds_threshold": true,
+      "status": "open",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0013",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 9,
+      "threshold": 57,
+      "exceeds_threshold": false,
+      "status": "open",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0014",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 56,
+      "threshold": 51,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0015",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 73,
+      "threshold": 40,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0016",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 19,
+      "threshold": 54,
+      "exceeds_threshold": false,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0017",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 6,
+      "threshold": 41,
+      "exceeds_threshold": false,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0018",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 72,
+      "threshold": 51,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0019",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 54,
+      "threshold": 53,
+      "exceeds_threshold": true,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0020",
+      "sensor": "voltage",
+      "unit": "V (assumed)",
+      "value": 26,
+      "threshold": 52,
+      "exceeds_threshold": false,
+      "status": "closed",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0021",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 92,
+      "threshold": 52,
+      "exceeds_threshold": true,
+      "status": "open",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0022",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 35,
+      "threshold": 50,
+      "exceeds_threshold": false,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0023",
+      "sensor": "current",
+      "unit": "A (assumed)",
+      "value": 52,
+      "threshold": 41,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    },
+    {
+      "sample_id": "SAMPLE-0024",
+      "sensor": "temperature",
+      "unit": "C (assumed)",
+      "value": 85,
+      "threshold": 52,
+      "exceeds_threshold": true,
+      "status": "pending",
+      "schema_valid": true
+    }
+  ]
+}

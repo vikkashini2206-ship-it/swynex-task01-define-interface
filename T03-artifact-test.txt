@@ -1,0 +1,5 @@
+Total records : 1
+Valid records : 0
+Invalid records : 1
+Output file : validation/invalid-output.csv
+Validation completed.  
