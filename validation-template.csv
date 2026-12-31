@@ -1,0 +1,4 @@
+case_id,case_type,input_summary,expected_result,observed_result,status,evidence
+TC-01,NORMAL,"SAMPLE-0001 voltage value=42.00 V threshold=60.00 V status=open","PASS - NOMINAL reading within threshold","PASS (value=42.00 V, threshold=60.00 V, state=NOMINAL, status=open)",PASS,"outputs/task1 output.png; outputs/validation_evidence.txt"
+TC-02,MISSING_INPUT,"SAMPLE-0002 current has_value=0 threshold=57.00 A","FAIL - reject missing value without silent replacement","FAIL (missing required field; not silently replaced)",PASS,"outputs/task1 output.png; outputs/validation_evidence.txt"
+TC-03,CONSTRAINT_VIOLATION,"SAMPLE-0025 temperature value=-15.00 degC threshold=55.00 degC","FAIL - reject negative sensor value","FAIL (constraint violation: value=-15.00 degC < 0)",PASS,"outputs/task1 output.png; outputs/validation_evidence.txt"
